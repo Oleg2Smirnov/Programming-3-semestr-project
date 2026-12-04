@@ -28,6 +28,6 @@ private:
     // рисовалка панели
     void drawPlot(Rectangle box, const TelemetryPoint* data, size_t count, bool isSpeed, const char* title, Color col);
     // рисовалка графиков
-    void drawHodograph(Rectangle box, const TelemetryPoint* data, size_t count, double sphereOfInfluence);
+    void drawHodograph(Rectangle box, const TelemetryPoint* data, size_t count, double sphereOfInfluence); 
     // годограф с подсветкой точек внутри сферы Хилла (сферы влияния планеты)
 };
