@@ -1,13 +1,17 @@
+/*
+Чтение входных данных
+*/
+
 #pragma once
-#include "Simulation.hpp"
+#include "Simulation.hpp"       // нужно чтобы знать типы
 #include <algorithm>
-#include <cctype>
+#include <cctype>       // перевод регистра
 #include <iostream>
 #include <string>
 
 class CliParser {
 public:
-    static SimulationConfig parse(int argc, char* argv[], bool& outShouldExit) {
+    static SimulationConfig parse(int argc, char* argv[], bool& outShouldExit) {        // количество слов и сами слова, help -> без симуляции
         SimulationConfig config;
         outShouldExit = false;
 
@@ -25,10 +29,10 @@ public:
             } else if (arg == "--e" && i + 1 < argc) {
                 config.satEccentricity = std::clamp(std::stod(argv[++i]), 0.01, 0.98);
             } else if (arg == "--rp" && i + 1 < argc) {
-                config.targetPeriapsis = std::max(1e-6, std::stod(argv[++i]));
+                config.targetPeriapsis = std::max(1e-6, std::stod(argv[++i]));      // мин расстояние
             } else if (arg == "--mode" && i + 1 < argc) {
                 std::string modeStr = toLower(argv[++i]);
-                if (modeStr == "decel" || modeStr == "brake" || modeStr == "slow") {
+                if (modeStr == "decel" || modeStr == "brake" || modeStr == "slow") {        // замедление
                     config.maneuver = ManeuverType::Decelerate;
                 } else {
                     config.maneuver = ManeuverType::Accelerate;

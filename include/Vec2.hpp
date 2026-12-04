@@ -1,3 +1,8 @@
+/*
+¬екторна€ алгебра
+»спользуетс€ дл€ работы с векторами скоростей, ускорений, а также радиус-векторами
+*/
+
 #pragma once
 #include <cmath>
 
@@ -20,6 +25,6 @@ struct Vec2 {
     double length() const { return std::sqrt(lengthSq()); }
 };
 
-inline Vec2 operator*(double scalar, const Vec2& v) {
+inline Vec2 operator*(double scalar, const Vec2& v) {       // много где используетс€, требуетс€ inline дл€ отсутстви€ повторного определени€
     return {v.x * scalar, v.y * scalar};
 }
