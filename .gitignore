@@ -3,4 +3,3 @@ libs/
 output/
 .vscode/
 src/main.cpp
-src/Renderer.cpp
