@@ -2,4 +2,3 @@ build/
 libs/
 output/
 .vscode/
-src/main.cpp
