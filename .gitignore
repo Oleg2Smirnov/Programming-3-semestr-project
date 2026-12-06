@@ -2,4 +2,5 @@ build/
 libs/
 output/
 .vscode/
-src/
+src/main.cpp
+src/Renderer.cpp

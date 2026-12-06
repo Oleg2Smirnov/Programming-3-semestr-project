@@ -1,3 +1,7 @@
+/*
+Окно с космосом и графиками
+*/
+
 #pragma once
 #include "Simulation.hpp"       // классы
 #include "raylib.h"
